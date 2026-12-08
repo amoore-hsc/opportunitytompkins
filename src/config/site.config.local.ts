@@ -21,9 +21,9 @@ export const localConfig: SiteConfig = {
 
   exemptionFormUrl:
     "https://docs.google.com/forms/d/e/1FAIpQLSfXDths0eQwRcWRMrqVdjjhILjLpi5qz7lMyn27VyhdKTt6nw/viewform",
-  // Flip to true once the parity report is signed off. Until then the SNAP
-  // buttons keep opening the Google Form; /snap-screener still works directly.
-  snapScreenerEnabled: false,
+  // SNAP buttons open the on-site screener at /snap-screener. Set to false
+  // to send them back to the Google Form above.
+  snapScreenerEnabled: true,
 
   // All Medicaid questions go to the Human Services Coalition, never DSS.
   medicaidContactName: "Human Services Coalition",
