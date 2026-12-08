@@ -8,7 +8,6 @@ import { ElectronicVerificationForms } from "@/components/ElectronicVerification
 import { siteConfig } from "@/config";
 import { BenefitChooser } from "@/components/benefits/BenefitChooser";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
-import { telHref } from "@/lib/siteSettings";
 
 import workforceNYLogo from "@/assets/workforce-ny-logo.png";
 import chrnLogo from "@/assets/chrn-logo.jpg";
@@ -43,20 +42,16 @@ const Index = () => {
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
               ,{" "}
-              <a href={telHref(snapContact.phone)} className="whitespace-nowrap hover:underline">
-                {snapContact.phone}
-              </a>
+              <span className="whitespace-nowrap">{snapContact.phone}</span>
             </p>
             <p>
-              <strong>Medicaid questions?</strong>{" "}
+              <strong>Medicaid questions or enrollment assistance?</strong>{" "}
               <a href={medicaidContact.url} target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">
                 {medicaidContact.label}
                 <span className="sr-only"> (opens in a new tab)</span>
               </a>
               ,{" "}
-              <a href={telHref(medicaidContact.phone)} className="whitespace-nowrap hover:underline">
-                {medicaidContact.phone}
-              </a>
+              <span className="whitespace-nowrap">{medicaidContact.phone}</span>
             </p>
           </div>
         </DialogContent>
@@ -165,14 +160,14 @@ const Index = () => {
                <img src={workforceNYLogo} alt="Tompkins Workforce New York Logo" className="h-48 w-auto object-contain rounded-lg shadow-md" />
              </a>
              <p className="text-lg text-foreground">
-               Career Center: <a href="tel:607-272-7570" className="text-primary hover:underline">(607) 272-7570</a>
+               Career Center: (607) 272-7570
              </p>
            </div>
             <div className="flex flex-col items-center gap-6">
              <a href="https://hsctc.org/network/" target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
                <img src={chrnLogo} alt="Community Health & Resource Network Logo" className="h-48 w-auto object-contain rounded-lg shadow-md" />
              </a>
-             <p className="text-lg text-foreground">Dial 211: <a href="tel:1-877-211-8667" className="text-primary hover:underline">877-211-8667</a>
+             <p className="text-lg text-foreground">Dial 211: 877-211-8667
              </p>
            </div>
             <div className="flex flex-col items-center gap-6">
@@ -180,7 +175,7 @@ const Index = () => {
                <img src={foodbankLogo} alt="Food Bank of the Southern Tier Logo" className="h-48 w-auto object-contain rounded-lg shadow-md" />
              </a>
              <p className="text-lg text-foreground">
-               <a href="tel:607-796-6061" className="text-primary hover:underline">(607) 796-6061</a>
+               (607) 796-6061
              </p>
            </div>
          </div>

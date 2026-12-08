@@ -28,7 +28,7 @@ export const localConfig: SiteConfig = {
   // All Medicaid questions go to the Human Services Coalition, never DSS.
   medicaidContactName: "Human Services Coalition",
   medicaidContactUrl: "https://hsctc.org/stayinsured/",
-  medicaidContactPhone: "(607) 211-8667",
+  medicaidContactPhone: "877-211-8667",
 
   nysohPhone: "1-855-355-5777",
   medicaidToolUrl: "https://info.nystateofhealth.ny.gov/medicaid-requirements-tool",

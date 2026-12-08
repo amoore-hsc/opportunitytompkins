@@ -13,7 +13,7 @@ describe("site settings fallback", () => {
     });
     expect(defaults.medicaidContact).toEqual({
       label: "Human Services Coalition",
-      phone: "(607) 211-8667",
+      phone: "877-211-8667",
       url: "https://hsctc.org/stayinsured/",
     });
     expect(defaults.nysohPhone.phone).toBe("1-855-355-5777");

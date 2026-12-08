@@ -73,7 +73,7 @@ USING (public.has_role(auth.uid(), 'admin'));
 -- never overwrites an edit made in the table editor.
 INSERT INTO public.site_settings (key, label, phone, url) VALUES
   ('snap_contact',     'Tompkins County DSS',      '(607) 274-5680', 'https://www.tompkinscountyny.gov/All-Departments/Social-Services'),
-  ('medicaid_contact', 'Human Services Coalition', '(607) 211-8667', 'https://hsctc.org/stayinsured/'),
+  ('medicaid_contact', 'Human Services Coalition', '877-211-8667', 'https://hsctc.org/stayinsured/'),
   ('nysoh_phone',      'NY State of Health',       '1-855-355-5777', NULL),
   ('medicaid_tool',    'NY State of Health tool',  NULL,             'https://info.nystateofhealth.ny.gov/medicaid-requirements-tool'),
   ('nydocsubmit_info', 'NYDocSubmit information',  NULL,             'https://otda.ny.gov/programs/nydocsubmit'),

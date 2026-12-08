@@ -1,5 +1,4 @@
 import { useSiteSettings } from "@/hooks/useSiteSettings";
-import { telHref } from "@/lib/siteSettings";
 
 /**
  * Site-wide navy strip: who to call about SNAP (DSS) and about Medicaid
@@ -14,19 +13,15 @@ export const ContactStrip = () => {
       <ul className="container mx-auto flex flex-wrap justify-center gap-x-8 gap-y-1 text-center">
         <li>
           <strong>SNAP questions:</strong> {snapContact.label}{" "}
-          <a href={telHref(snapContact.phone)} className="whitespace-nowrap hover:underline">
-            {snapContact.phone}
-          </a>
+          <span className="whitespace-nowrap">{snapContact.phone}</span>
         </li>
         <li>
-          <strong>Medicaid questions:</strong>{" "}
+          <strong>Medicaid questions or enrollment assistance:</strong>{" "}
           <a href={medicaidContact.url} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap underline hover:no-underline">
             {medicaidContact.label}
             <span className="sr-only"> (opens in a new tab)</span>
           </a>{" "}
-          <a href={telHref(medicaidContact.phone)} className="whitespace-nowrap hover:underline">
-            {medicaidContact.phone}
-          </a>
+          <span className="whitespace-nowrap">{medicaidContact.phone}</span>
         </li>
       </ul>
     </aside>
