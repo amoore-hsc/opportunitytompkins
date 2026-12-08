@@ -29,7 +29,7 @@ const Index = () => {
         <DialogContent className="max-h-[90dvh] overflow-y-auto sm:max-w-lg">
           <DialogHeader className="text-center sm:text-center">
             <DialogTitle className="text-2xl leading-tight">You may be exempt from new work requirements.</DialogTitle>
-            <DialogDescription className="text-base">What would you like to check?</DialogDescription>
+            <DialogDescription className="sr-only">What would you like to check?</DialogDescription>
           </DialogHeader>
           <div className="text-center">
             <BenefitChooser layout="popup" onSnapNavigate={() => setShowPopup(false)} />
@@ -40,17 +40,16 @@ const Index = () => {
               <a href={snapContact.url} target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">
                 {snapContact.label}
                 <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-              ,{" "}
+              </a>{" "}
               <span className="whitespace-nowrap">{snapContact.phone}</span>
             </p>
             <p>
-              <strong>Medicaid questions or enrollment assistance?</strong>{" "}
-              <a href={medicaidContact.url} target="_blank" rel="noopener noreferrer" className="text-primary underline hover:no-underline">
+              <strong>Medicaid questions or enrollment assistance?</strong>
+              <br />
+              <a href={medicaidContact.url} target="_blank" rel="noopener noreferrer" className="whitespace-nowrap text-primary underline hover:no-underline">
                 {medicaidContact.label}
                 <span className="sr-only"> (opens in a new tab)</span>
-              </a>
-              ,{" "}
+              </a>{" "}
               <span className="whitespace-nowrap">{medicaidContact.phone}</span>
             </p>
           </div>

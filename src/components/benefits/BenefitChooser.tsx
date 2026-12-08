@@ -31,7 +31,7 @@ export const BenefitChooser = ({ layout, onSnapNavigate }: BenefitChooserProps) 
 
   return (
     <div className={cn("grid gap-4", !popup && "sm:grid-cols-2 sm:gap-6")}>
-      <div className="flex flex-col gap-2">
+      <div className={cn("flex flex-col", !popup && "gap-2")}>
         {siteConfig.snapScreenerEnabled ? (
           <Button asChild size="lg" className={buttonClass}>
             <Link to="/snap-screener" aria-describedby={snapHelpId} onClick={onSnapNavigate}>
@@ -46,12 +46,12 @@ export const BenefitChooser = ({ layout, onSnapNavigate }: BenefitChooserProps) 
             </a>
           </Button>
         )}
-        <p id={snapHelpId} className="text-sm text-muted-foreground">
+        <p id={snapHelpId} className={cn("text-sm text-muted-foreground", popup && "sr-only")}>
           {siteConfig.snapScreenerEnabled ? "Answer a few questions on this site" : "Opens the SNAP screener in a new tab"}
         </p>
       </div>
 
-      <div className="flex flex-col gap-2">
+      <div className={cn("flex flex-col", !popup && "gap-2")}>
         <Button
           asChild
           size="lg"
@@ -62,7 +62,7 @@ export const BenefitChooser = ({ layout, onSnapNavigate }: BenefitChooserProps) 
             <ExternalLink aria-hidden="true" />
           </a>
         </Button>
-        <p id={medicaidHelpId} className="text-sm text-muted-foreground">
+        <p id={medicaidHelpId} className={cn("text-sm text-muted-foreground", popup && "sr-only")}>
           Opens the NY State of Health tool in a new tab
         </p>
       </div>
