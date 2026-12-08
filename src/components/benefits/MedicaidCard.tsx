@@ -1,7 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
-import { telHref } from "@/lib/siteSettings";
 
 /**
  * Medicaid link-out card shown beside every SNAP screener result.
@@ -43,15 +42,11 @@ export const MedicaidCard = () => {
           <span className="sr-only"> (opens in a new tab)</span>
         </a>
         :{" "}
-        <a href={telHref(medicaidContact.phone)} className="whitespace-nowrap hover:underline">
-          {medicaidContact.phone}
-        </a>
+        <span className="whitespace-nowrap">{medicaidContact.phone}</span>
         <br />
         <span className="whitespace-nowrap">
           {nysohPhone.label}:{" "}
-          <a href={telHref(nysohPhone.phone)} className="hover:underline">
-            {nysohPhone.phone}
-          </a>
+          {nysohPhone.phone}
         </span>
       </p>
     </section>

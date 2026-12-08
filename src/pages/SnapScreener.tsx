@@ -8,7 +8,6 @@ import { siteConfig } from "@/config";
 import { SNAP_QUESTIONS, type SnapOutcome, type SnapQuestionKey } from "@/config/snapScreener";
 import { useSiteSettings } from "@/hooks/useSiteSettings";
 import { evaluateSnap, type SnapAnswers } from "@/lib/snapScreener";
-import { telHref } from "@/lib/siteSettings";
 import { cn } from "@/lib/utils";
 
 /*
@@ -30,11 +29,7 @@ const Pill = () => (
   </p>
 );
 
-const PhoneLink = ({ phone }: { phone: string }) => (
-  <a href={telHref(phone)} className="whitespace-nowrap underline hover:no-underline">
-    {phone}
-  </a>
-);
+const PhoneLink = ({ phone }: { phone: string }) => <span className="whitespace-nowrap">{phone}</span>;
 
 const ExternalButtonLink = ({
   href,

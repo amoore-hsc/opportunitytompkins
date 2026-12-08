@@ -41,13 +41,13 @@ describe("Medicaid copy never mentions DSS", () => {
 
   it("Medicaid line of the header strip", () => {
     const strip = read("components/benefits/ContactStrip.tsx");
-    const medicaidLine = strip.slice(strip.indexOf("Medicaid questions:"));
+    const medicaidLine = strip.slice(strip.indexOf("Medicaid questions or enrollment assistance:"));
     expect(medicaidLine).not.toMatch(DSS);
   });
 
   it("Medicaid line of the homepage popup", () => {
     const index = read("pages/Index.tsx");
-    const medicaidLine = index.slice(index.indexOf("Medicaid questions?"), index.indexOf("</DialogContent>"));
+    const medicaidLine = index.slice(index.indexOf("Medicaid questions or enrollment assistance?"), index.indexOf("</DialogContent>"));
     expect(medicaidLine).not.toMatch(DSS);
   });
 });
@@ -59,13 +59,13 @@ describe("SNAP copy never sends SNAP questions to the Medicaid contact", () => {
 
   it("SNAP line of the header strip", () => {
     const strip = read("components/benefits/ContactStrip.tsx");
-    const snapLine = strip.slice(strip.indexOf("SNAP questions:"), strip.indexOf("Medicaid questions:"));
+    const snapLine = strip.slice(strip.indexOf("SNAP questions:"), strip.indexOf("Medicaid questions or enrollment assistance:"));
     expect(snapLine).not.toMatch(MEDICAID_CONTACT);
   });
 
   it("SNAP line of the homepage popup", () => {
     const index = read("pages/Index.tsx");
-    const snapLine = index.slice(index.indexOf("SNAP questions?"), index.indexOf("Medicaid questions?"));
+    const snapLine = index.slice(index.indexOf("SNAP questions?"), index.indexOf("Medicaid questions or enrollment assistance?"));
     expect(snapLine).not.toMatch(MEDICAID_CONTACT);
   });
 });
